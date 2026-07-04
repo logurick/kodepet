@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>KodePet</AssemblyName>
+    <RootNamespace>KodePet.Desktop</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KodePet.AI\KodePet.AI.csproj" />
+    <ProjectReference Include="..\KodePet.Application\KodePet.Application.csproj" />
+    <ProjectReference Include="..\KodePet.Domain\KodePet.Domain.csproj" />
+    <ProjectReference Include="..\KodePet.Infrastructure\KodePet.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

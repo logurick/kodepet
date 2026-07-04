@@ -1,0 +1,73 @@
+<Window x:Class="KodePet.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="KodePet"
+        Width="180"
+        Height="220"
+        AllowsTransparency="True"
+        Background="Transparent"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True">
+    <Grid MouseLeftButtonDown="OnMouseLeftButtonDown">
+        <Border x:Name="SpeechBubble"
+                MinWidth="130"
+                MaxWidth="260"
+                Padding="12"
+                Margin="0,0,0,102"
+                VerticalAlignment="Bottom"
+                HorizontalAlignment="Center"
+                Background="#F8FFFDF7"
+                BorderBrush="#DD7AA7B7"
+                BorderThickness="1"
+                CornerRadius="8"
+                Visibility="Collapsed">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Name="SpeechText"
+                           TextWrapping="Wrap"
+                           Foreground="#263238"
+                           FontSize="13"
+                           LineHeight="18" />
+                <Button Grid.Column="1"
+                        Width="22"
+                        Height="22"
+                        Margin="8,0,0,0"
+                        Padding="0"
+                        Content="×"
+                        Click="OnCloseSpeechClick" />
+            </Grid>
+        </Border>
+
+        <Border Width="112"
+                Height="112"
+                VerticalAlignment="Bottom"
+                HorizontalAlignment="Center"
+                Margin="0,0,0,8"
+                Background="#FFF4C6D8"
+                BorderBrush="#FF8FB9C5"
+                BorderThickness="2"
+                CornerRadius="56">
+            <Grid>
+                <Ellipse Width="72" Height="58" Fill="#FFFFF8F0" VerticalAlignment="Center" />
+                <Ellipse Width="10" Height="12" Fill="#FF2E3440" Margin="32,42,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" />
+                <Ellipse Width="10" Height="12" Fill="#FF2E3440" Margin="0,42,32,0" HorizontalAlignment="Right" VerticalAlignment="Top" />
+                <Path Data="M 48 70 Q 56 78 64 70"
+                      Stroke="#FF2E3440"
+                      StrokeThickness="2"
+                      Fill="Transparent" />
+                <TextBlock x:Name="StateText"
+                           Text="Idle"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Bottom"
+                           Margin="0,0,0,16"
+                           FontSize="11"
+                           Foreground="#FF44515B" />
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

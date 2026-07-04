@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+.vscode/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+*.log
+TestResults/
+coverage/
+*.nupkg
+*.snupkg
